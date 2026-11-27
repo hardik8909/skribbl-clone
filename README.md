@@ -4,7 +4,7 @@ A real-time multiplayer draw-and-guess game backend built with **Java and Spring
 
 > Built as an internship technical assessment.
 
-🎮 **Live demo:** https://skribbl-frontend-blush.vercel.app
+🎮 **Live demo:** https://skribbl-frontend-five.vercel.app
 🖥️ **Frontend repo:** [hardik8909/skribbl-frontend](https://github.com/hardik8909/skribbl-frontend)
 
 ## Features
